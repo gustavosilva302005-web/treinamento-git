@@ -14,3 +14,11 @@ Este repositório foi criado para praticar Git e GitHub.
 - git add
 - git commit
 - git log
+
+## Conceitos aprendidos
+
+- Branch: linha independente de desenvolvimento
+- Merge: integração das alterações de uma branch
+- Remote: repositório hospedado remotamente
+- Push: envio dos commits locais para o repositório remoto
+- Pull Request: solicitação para revisar e integrar alterações
